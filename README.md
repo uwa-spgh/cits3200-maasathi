@@ -1,3 +1,5 @@
+<img src="icons/icon-96.webp" alt="icon" align="left" padding="5px">
+
 # cits3200-maasathi
 MaaSathi an mHealth application for childhood immunisation reminders and information. (Bangladesh)
 
