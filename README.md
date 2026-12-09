@@ -1,7 +1,19 @@
-<img src="icons/icon-96.webp" alt="icon" align="left" padding="5px">
+<table>
+<tr>
+<td width="120">
+
+<img src="icons/icon-96.webp" alt="MaaSathi icon" width="96">
+
+</td>
+<td>
 
 # cits3200-maasathi
-MaaSathi an mHealth application for childhood immunisation reminders and information. (Bangladesh)
+
+MaaSathi, an mHealth application for childhood immunisation reminders and information (Bangladesh).
+
+</td>
+</tr>
+</table>
 
 ## Project Overview
 MaaSathi is a cross-platform, offline-first mobile application developed to support maternal health in low-to-middle-income countries, specifically Bangladesh. The application provides offline pregnancy tracking, localized appointment notifications, and emergency facility routing. It is engineered to operate on low-end hardware with stringent data privacy standards via local sandboxed storage.
